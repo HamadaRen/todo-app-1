@@ -9,9 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "jotai": "^2.15.0",
     "next": "15.5.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "react-hot-toast": "^2.6.0",
     "styled-component": "^2.8.0",
     "styled-components": "^6.1.19"
   },
